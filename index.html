@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RutaViva | Guía educativa de movilidad y seguridad vial en Colombia</title>
+<meta name="description" content="Guía educativa gratuita sobre movilidad vial, transporte público y seguridad vial en Colombia. Contenido de libre acceso, sin pagos ni donaciones.">
+<meta name="keywords" content="movilidad vial, transporte público, seguridad vial, educación vial, Colombia, movilidad sostenible">
+<meta name="author" content="RutaViva">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#062a2b">
+<link rel="canonical" href="https://white-bush-02cb22210.6.azurestaticapps.net/">
+<link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root{
+  --teal-profundo:#062a2b;
+  --teal-bosque:#0a3d3e;
+  --teal-medio:#0e5254;
+  --teal-vivo:#14b8a6;
+  --lima-electrico:#a3e635;
+  --lima-suave:#d9f99d;
+  --menta:#ccfbf1;
+  --hielo:#f0fdfa;
+  --carbon:#04201f;
+  --blanco:#ffffff;
+  --texto:#0a2e2f;
+  --texto-suave:#4a6b6c;
+  --borde:#bfe5e2;
+  --sombra:0 8px 32px rgba(6,42,43,0.12);
+  --sombra-hover:0 18px 50px rgba(6,42,43,0.25);
+  --radio:18px;
+  --radio-sm:10px;
+  --max:1180px;
+  --trans:0.3s cubic-bezier(0.25,0.8,0.25,1);
+  --fuente:'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --fuente-titulo:'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+body{
+  font-family:var(--fuente);
+  color:var(--texto);
+  background:var(--blanco);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+.contenedor{ width:100%; max-width:var(--max); margin:0 auto; padding:0 24px; }
+
+/* ===== HEADER ===== */
+.cabecera{ position:sticky; top:0; z-index:1000; padding:14px 0 0; }
+.barra-nav{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 22px; max-width:var(--max); margin:0 auto;
+  background:rgba(255,255,255,0.94); backdrop-filter:blur(18px);
+  border:2px solid var(--teal-profundo); border-radius:var(--radio);
+  box-shadow:0 8px 30px rgba(6,42,43,0.15);
+}
+.logo{
+  display:flex; align-items:center; gap:12px;
+  font-family:var(--fuente-titulo); font-weight:700; font-size:1.2rem;
+  color:var(--teal-profundo); text-decoration:none; letter-spacing:-0.02em;
+}
+.logo-icono{
+  width:44px; height:44px;
+  background:linear-gradient(135deg, var(--teal-profundo), var(--teal-vivo));
+  color:var(--blanco); border-radius:var(--radio-sm);
+  display:grid; place-items:center; font-size:1.3rem;
+}
+.menu{ display:flex; gap:4px; list-style:none; margin:0; padding:0; align-items:center; }
+.menu a{
+  color:var(--texto); padding:8px 14px; border-radius:var(--radio-sm);
+  font-size:0.88rem; font-weight:600; transition:all var(--trans); text-decoration:none;
+}
+.menu a:hover{ background:var(--hielo); color:var(--teal-profundo); }
+.menu a.activo{ color:var(--blanco); background:var(--teal-profundo); }
+.boton-menu{
+  display:none; background:none; border:2px solid var(--borde);
+  border-radius:var(--radio-sm); padding:7px 11px; cursor:pointer;
+  font-size:1.2rem; color:var(--teal-profundo);
+}
+
+/* ===== FRANJA ===== */
+.franja-valores{
+  background:var(--carbon); color:var(--lima-electrico);
+  padding:10px 0; text-align:center; font-weight:700; font-size:0.85rem;
+  margin-top:14px; letter-spacing:0.02em;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background:linear-gradient(160deg, #062a2b 0%, #0a3d3e 50%, #0e5254 100%);
+  color:#fff; padding:110px 0 90px; position:relative; overflow:hidden;
+}
+.hero::before{
+  content:''; position:absolute; top:-30%; right:-10%;
+  width:600px; height:600px;
+  background:radial-gradient(circle, rgba(163,230,53,0.18) 0%, transparent 70%);
+  border-radius:50%;
+}
+.hero::after{
+  content:''; position:absolute; bottom:-2px; left:0; right:0;
+  height:90px; background:var(--blanco);
+  clip-path:polygon(0 60%, 100% 0, 100% 100%, 0 100%);
+}
+.hero .contenedor{ position:relative; z-index:2; }
+.hero-grid{ display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; }
+.hero-texto h1{
+  font-family:var(--fuente-titulo); color:#fff; margin-bottom:18px;
+  font-size:clamp(2.1rem,4.5vw,3.3rem); font-weight:700; line-height:1.12; letter-spacing:-0.03em;
+}
+.hero-texto h1 span{ color:var(--lima-electrico); }
+.hero-texto p.subtitulo{ font-size:clamp(1rem,1.8vw,1.15rem); margin:0 0 30px; color:rgba(255,255,255,0.88); }
+.hero-botones{ display:flex; gap:14px; flex-wrap:wrap; }
+.boton{
+  display:inline-block; padding:14px 32px; border-radius:var(--radio-sm);
+  font-weight:700; font-size:0.97rem; border:none; cursor:pointer;
+  transition:all var(--trans); text-decoration:none; font-family:var(--fuente);
+}
+.boton:hover{ transform:translateY(-3px); }
+.boton.primario{ background:var(--lima-electrico); color:var(--carbon); }
+.boton.secundario{ background:transparent; color:#fff; border:2px solid rgba(163,230,53,0.5); }
+.hero-tarjeta{
+  background:rgba(163,230,53,0.07); border:2px solid rgba(163,230,53,0.22);
+  border-radius:var(--radio); padding:30px 28px; color:#fff;
+}
+.hero-tarjeta h3{ font-family:var(--fuente-titulo); color:var(--lima-electrico); font-size:1.15rem; margin-bottom:14px; }
+.hero-tarjeta ul{ list-style:none; padding:0; margin:0; }
+.hero-tarjeta ul li{ display:flex; gap:10px; margin-bottom:12px; font-size:0.92rem; color:rgba(255,255,255,0.92); }
+.hero-tarjeta ul li::before{ content:'✓'; color:var(--lima-electrico); font-weight:800; }
+
+/* ===== SECCIONES ===== */
+.seccion{ padding:80px 0; }
+.seccion:nth-child(even){ background:var(--hielo); }
+.seccion-encabezado{ max-width:760px; margin-bottom:44px; }
+.etiqueta-seccion{
+  display:inline-block; background:var(--teal-profundo); color:var(--blanco);
+  font-weight:700; font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase;
+  padding:6px 16px; border-radius:var(--radio-sm); margin-bottom:16px;
+}
+h2{ font-family:var(--fuente-titulo); font-size:clamp(1.5rem,3vw,2.2rem); font-weight:700; color:var(--teal-profundo); }
+h3{ font-family:var(--fuente-titulo); font-size:1.2rem; font-weight:600; color:var(--teal-medio); }
+p{ margin:0 0 1.1rem; color:var(--texto-suave); }
+
+/* ===== TARJETAS ===== */
+.rejilla{ display:grid; gap:22px; }
+.rejilla-2{ grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); }
+.rejilla-3{ grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+.rejilla-4{ grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
+.tarjeta{
+  background:var(--blanco); border:1px solid var(--borde);
+  border-top:4px solid var(--teal-medio); border-radius:var(--radio);
+  padding:28px 24px; box-shadow:var(--sombra); transition:all var(--trans);
+}
+.tarjeta:hover{ transform:translateY(-6px); box-shadow:var(--sombra-hover); border-top-color:var(--lima-electrico); }
+.tarjeta .icono{ font-size:2.2rem; margin-bottom:14px; display:block; }
+.tarjeta h3{ margin-bottom:6px; }
+
+/* ===== AVISOS ===== */
+.aviso{ border-radius:var(--radio); padding:22px 26px; border-left:5px solid var(--teal-medio); background:var(--hielo); margin:22px 0; }
+.aviso.info{ border-left-color:var(--teal-vivo); background:#dcfaf6; }
+.aviso.exito{ border-left-color:var(--teal-profundo); background:#cdf5ee; }
+.aviso.peligro{ border-left-color:#e53935; background:#ffebee; }
+
+/* ===== PIE ===== */
+.pie{ background:var(--carbon); color:rgba(255,255,255,0.85); padding:70px 0 28px; position:relative; }
+.pie::before{
+  content:''; position:absolute; top:-1px; left:0; right:0; height:60px;
+  background:var(--blanco); clip-path:ellipse(80% 100% at 50% 0%);
+}
+.pie .contenedor{ position:relative; z-index:2; padding-top:20px; }
+.pie a{ color:var(--lima-electrico); text-decoration:none; }
+.pie-rejilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:30px; margin-bottom:30px; }
+.pie h4{ color:#fff; margin-bottom:12px; font-weight:700; font-size:1rem; }
+.pie p{ color:rgba(255,255,255,0.7); }
+.pie ul{ list-style:none; padding:0; }
+.pie ul li{ margin-bottom:6px; }
+.pie-legal{
+  border-top:1px solid rgba(163,230,53,0.18); padding-top:22px;
+  font-size:0.83rem; text-align:center; color:rgba(255,255,255,0.5);
+}
+.pie-legal a{ color:var(--lima-electrico); margin:0 7px; }
+
+@media (max-width:900px){ .hero-grid{ grid-template-columns:1fr; gap:32px; } }
+@media (max-width:860px){
+  .boton-menu{ display:block; }
+  .menu{
+    position:absolute; top:80px; left:16px; right:16px; flex-direction:column;
+    align-items:stretch; background:#fff; border:2px solid var(--teal-profundo);
+    border-radius:var(--radio); padding:12px 16px; display:none; box-shadow:var(--sombra-hover);
+  }
+  .menu.abierto{ display:flex; }
+  .menu a{ padding:11px 14px; }
+  .hero{ padding:76px 0 56px; }
+  .seccion{ padding:52px 0; }
+}
+@media (max-width:480px){ .rejilla-2,.rejilla-3,.rejilla-4{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header class="cabecera">
+  <nav class="barra-nav" aria-label="Navegación principal">
+    <a href="index.html" class="logo">
+      <span class="logo-icono">🛣️</span>
+      <span>RutaViva</span>
+    </a>
+    <button type="button" class="boton-menu" id="botonMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html" class="activo">Inicio</a></li>
+      <li><a href="#movilidad">Movilidad</a></li>
+      <li><a href="#transporte">Transporte</a></li>
+      <li><a href="#seguridad">Seguridad</a></li>
+      <li><a href="#glosario">Glosario</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="franja-valores">
+  📚 Guía 100% gratuita · Sin pagos · Sin donaciones · Contenido de libre acceso
+</div>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="contenedor">
+      <div class="hero-grid">
+        <div class="hero-texto">
+          <h1>Tu ruta hacia una movilidad más <span>viva y segura</span></h1>
+          <p class="subtitulo">Una guía educativa para comprender la movilidad vial, el transporte público y la seguridad en la vía. Clara, directa, gratuita y para todos.</p>
+          <div class="hero-botones">
+            <a href="#movilidad" class="boton primario">Comenzar ahora</a>
+            <a href="#indice" class="boton secundario">Ver temas</a>
+          </div>
+        </div>
+        <div class="hero-tarjeta">
+          <h3>Lo que encontrarás</h3>
+          <ul>
+            <li>Cómo funciona el transporte público</li>
+            <li>Qué es la movilidad sostenible</li>
+            <li>Glosario de términos viales</li>
+            <li>Consejos para moverte mejor</li>
+            <li>Todo 100% gratuito y sin registro</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="sobre">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 1 · Sobre esta guía</span>
+        <h2>Un proyecto educativo, transparente y para la comunidad</h2>
+        <p>Antes de empezar, queremos ser claros contigo sobre qué es RutaViva y qué no es.</p>
+      </div>
+      <div class="aviso exito">
+        <h3>📌 Aviso importante de financiación</h3>
+        <p>Esta guía educativa está <strong>100% financiada y escrita por su autor</strong>. <strong>No se aceptan donaciones. No se procesan pagos. No se vende ningún producto ni servicio.</strong> Todo el contenido es de <strong>libre acceso</strong> y siempre lo será.</p>
+      </div>
+      <div class="rejilla rejilla-3">
+        <div class="tarjeta"><span class="icono">🎯</span><h3>Nuestro objetivo</h3><p>Reunir información clara y útil sobre movilidad vial, transporte público y seguridad en la vía.</p></div>
+        <div class="tarjeta"><span class="icono">🤝</span><h3>Para quién es</h3><p>Para cualquier persona: estudiantes, familias, nuevos usuarios del transporte público y conductores.</p></div>
+        <div class="tarjeta"><span class="icono">💚</span><h3>Sin ánimo de lucro</h3><p>No buscamos ganar dinero. Es una iniciativa personal de divulgación para aportar algo positivo.</p></div>
+      </div>
+      <div class="aviso info">
+        <h3>Aviso de contenido educativo</h3>
+        <p>La información de este sitio es de carácter <strong>educativo y orientativo</strong>. No reemplaza la normativa oficial de tránsito, la señalización en la vía ni las indicaciones de las autoridades competentes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="indice">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 2 · Índice</span>
+        <h2>Todos los temas de la guía</h2>
+        <p>Puedes leerla de principio a fin o saltar directamente al tema que te interese.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px;">
+        <a href="#movilidad" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">¿Qué es la movilidad vial?</a>
+        <a href="#sostenible" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">Movilidad sostenible</a>
+        <a href="#transporte" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">Transporte público</a>
+        <a href="#glosario" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">Glosario interactivo</a>
+        <a href="#seguridad" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">Seguridad vial</a>
+        <a href="#faq" style="display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--borde); border-radius:var(--radio-sm); padding:12px 16px; font-weight:600; color:var(--texto); text-decoration:none;">Preguntas frecuentes</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="movilidad">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 3 · Conceptos</span>
+        <h2>¿Qué es la movilidad vial?</h2>
+      </div>
+      <p>La <strong>movilidad vial</strong> es la capacidad de las personas y los bienes para desplazarse de un lugar a otro dentro de un territorio, utilizando las vías y los distintos medios de transporte disponibles.</p>
+      <p>Cuando hablamos de movilidad, no pensamos únicamente en "ir rápido", sino en moverse de forma <strong>segura, eficiente, sostenible y accesible para todas las personas</strong>.</p>
+      <div class="rejilla rejilla-4">
+        <div class="tarjeta"><span class="icono">🚶</span><h3>Las personas</h3><p>Quienes se desplazan: peatones, pasajeros, ciclistas y conductores.</p></div>
+        <div class="tarjeta"><span class="icono">🛣️</span><h3>La infraestructura</h3><p>Vías, andenes, ciclorrutas, paraderos, semáforos y señalización.</p></div>
+        <div class="tarjeta"><span class="icono">🚌</span><h3>Los vehículos</h3><p>Buses, autos, motos, bicicletas, patinetes y vehículos de carga.</p></div>
+        <div class="tarjeta"><span class="icono">📋</span><h3>Las normas</h3><p>Reglas de tránsito que ordenan la circulación y protegen a todos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="sostenible">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 4 · Sostenibilidad</span>
+        <h2>La movilidad sostenible y sus pilares</h2>
+        <p>Movernos sin comprometer la salud del planeta ni la de las próximas generaciones.</p>
+      </div>
+      <div class="rejilla rejilla-3">
+        <div class="tarjeta"><span class="icono">🌳</span><h3>Aire más limpio</h3><p>Menos emisiones de gases contaminantes.</p></div>
+        <div class="tarjeta"><span class="icono">❤️</span><h3>Mejor salud</h3><p>Caminar y pedalear previene enfermedades.</p></div>
+        <div class="tarjeta"><span class="icono">💰</span><h3>Ahorro</h3><p>El transporte público es más económico que el carro.</p></div>
+        <div class="tarjeta"><span class="icono">⏱️</span><h3>Menos trancones</h3><p>Más personas en menos vehículos significa calles más fluidas.</p></div>
+        <div class="tarjeta"><span class="icono">🔇</span><h3>Menos ruido</h3><p>Ciudades más tranquilas y agradables.</p></div>
+        <div class="tarjeta"><span class="icono">🤝</span><h3>Más equidad</h3><p>Garantiza que todas las personas puedan moverse.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="transporte">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 5 · Transporte público</span>
+        <h2>¿Cómo funciona el transporte público en Colombia?</h2>
+      </div>
+      <div class="rejilla rejilla-2">
+        <div class="tarjeta"><span class="icono">🚇</span><h3>Transporte masivo</h3><p>Sistemas de gran capacidad: metros y sistemas tipo BRT con carriles exclusivos.</p></div>
+        <div class="tarjeta"><span class="icono">🚌</span><h3>Transporte colectivo</h3><p>Buses y busetas que circulan por rutas urbanas en calles compartidas.</p></div>
+        <div class="tarjeta"><span class="icono">🚕</span><h3>Transporte individual</h3><p>Taxis y servicios autorizados de puerta a puerta.</p></div>
+        <div class="tarjeta"><span class="icono">🚐</span><h3>Transporte intermunicipal</h3><p>Buses que conectan ciudades y municipios desde terminales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="glosario">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 6 · Glosario</span>
+        <h2>Glosario de movilidad</h2>
+      </div>
+      <dl style="display:grid; gap:12px;">
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">Actor vial</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Toda persona que interactúa en la vía: peatones, ciclistas, motociclistas, conductores y pasajeros.</dd>
+        </div>
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">BRT</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Bus Rapid Transit: sistema de buses de alta capacidad que circulan por carriles exclusivos.</dd>
+        </div>
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">Peatón</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Persona que se desplaza a pie por la vía.</dd>
+        </div>
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">Siniestro vial</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Suceso en la vía que causa daños, lesiones o muertes. Se prefiere este término a "accidente".</dd>
+        </div>
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">SOAT</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Seguro Obligatorio de Accidentes de Tránsito, que cubre atención a víctimas.</dd>
+        </div>
+        <div style="background:#fff; border:1px solid var(--borde); border-left:5px solid var(--lima-electrico); border-radius:var(--radio-sm); padding:16px 20px;">
+          <dt style="font-weight:700; color:var(--teal-profundo); font-size:1.05rem;">Transbordo</dt>
+          <dd style="margin:0; color:var(--texto-suave);">Cambio de una ruta o modo de transporte a otro dentro de un mismo viaje.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="seccion" id="seguridad">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Sección 7 · Seguridad</span>
+        <h2>¿Qué es la seguridad vial?</h2>
+      </div>
+      <p>La <strong>seguridad vial</strong> es el conjunto de acciones, normas y comportamientos orientados a <strong>prevenir los siniestros de tránsito y reducir sus consecuencias</strong>.</p>
+      <div class="aviso peligro">
+        <h3>¿Por qué decimos "siniestro" y no "accidente"?</h3>
+        <p>La mayoría de los hechos de tránsito son <strong>prevenibles</strong>: tienen causas como el exceso de velocidad, el alcohol o la distracción.</p>
+      </div>
+      <div class="rejilla rejilla-3">
+        <div class="tarjeta"><span class="icono">🧠</span><h3>Comportamiento</h3><p>Educación y cultura vial.</p></div>
+        <div class="tarjeta"><span class="icono">🛣️</span><h3>Vías seguras</h3><p>Infraestructura que perdona errores.</p></div>
+        <div class="tarjeta"><span class="icono">🚗</span><h3>Vehículos seguros</h3><p>Vehículos en buen estado.</p></div>
+        <div class="tarjeta"><span class="icono">🚑</span><h3>Atención oportuna</h3><p>Respuesta rápida tras un siniestro.</p></div>
+        <div class="tarjeta"><span class="icono">📜</span><h3>Gestión y normas</h3><p>Leyes que ordenan el sistema.</p></div>
+        <div class="tarjeta"><span class="icono">📊</span><h3>Datos y prevención</h3><p>Estudiar para evitar siniestros.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="faq">
+    <div class="contenedor">
+      <div class="seccion-encabezado">
+        <span class="etiqueta-seccion">Preguntas frecuentes</span>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div style="display:grid; gap:12px;">
+        <div style="border:1px solid var(--borde); border-radius:var(--radio-sm); background:#fff; padding:20px 24px;">
+          <h3 style="margin-bottom:8px;">¿Esta página cobra por su contenido?</h3>
+          <p style="margin:0;">No. RutaViva es <strong>100% gratuita</strong>. No se procesan pagos, no se aceptan donaciones y todo el contenido es de libre acceso.</p>
+        </div>
+        <div style="border:1px solid var(--borde); border-radius:var(--radio-sm); background:#fff; padding:20px 24px;">
+          <h3 style="margin-bottom:8px;">¿Quién financia este sitio?</h3>
+          <p style="margin:0;">Esta guía está <strong>financiada y escrita en su totalidad por su autor</strong>, como un aporte educativo a la comunidad, sin ánimo de lucro.</p>
+        </div>
+        <div style="border:1px solid var(--borde); border-radius:var(--radio-sm); background:#fff; padding:20px 24px;">
+          <h3 style="margin-bottom:8px;">¿La información reemplaza la normativa oficial?</h3>
+          <p style="margin:0;">No. El contenido es educativo y orientativo. La norma oficial en Colombia es el Código Nacional de Tránsito.</p>
+        </div>
+        <div style="border:1px solid var(--borde); border-radius:var(--radio-sm); background:#fff; padding:20px 24px;">
+          <h3 style="margin-bottom:8px;">¿Usan cookies?</h3>
+          <p style="margin:0;">Este sitio no utiliza cookies de publicidad ni rastreo. Revisa nuestras páginas legales para más detalle.</p>
+        </div>
+      </div>
+      <div class="aviso exito" style="margin-top:30px;">
+        <h3>¿Te resultó útil esta guía?</h3>
+        <p>Compártela con tu familia, tus amigos o tu comunidad. Difundir educación vial también salva vidas.</p>
+        <a href="contacto.html" class="boton primario" style="margin-top:8px; display:inline-block;">Escríbenos tu opinión</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--carbon); color:#fff; padding:56px 0; text-align:center;">
+    <div class="contenedor" style="max-width:820px; margin:0 auto;">
+      <h2 style="color:var(--lima-electrico);">Compromiso de transparencia</h2>
+      <p style="font-size:1.1rem; color:rgba(255,255,255,0.85);">
+        <strong>RutaViva</strong> es una guía educativa <strong>100% financiada y escrita por su autor</strong>. No se aceptan donaciones, no se procesan pagos y no se vende ningún producto o servicio. Todo el contenido es de <strong>libre acceso</strong>.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie-rejilla">
+      <div><h4>🛣️ RutaViva</h4><p>Guía educativa y gratuita sobre movilidad vial, transporte público y seguridad vial en Colombia.</p></div>
+      <div><h4>Temas principales</h4><ul><li><a href="#movilidad">Movilidad vial</a></li><li><a href="#transporte">Transporte público</a></li><li><a href="#seguridad">Seguridad vial</a></li><li><a href="#glosario">Glosario</a></li></ul></div>
+      <div><h4>Información legal</h4><ul><li><a href="privacidad.html">Política de Privacidad</a></li><li><a href="politicas-cookies.html">Política de Cookies</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Emergencias</h4><ul><li>📞 Línea única en Colombia: 123</li></ul></div>
+    </div>
+    <div class="pie-legal">
+      <p>© 2026 RutaViva — Todos los derechos reservados.</p>
+      <p><a href="privacidad.html">Privacidad</a> · <a href="politicas-cookies.html">Cookies</a> · <a href="contacto.html">Contacto</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var botonMenu = document.getElementById('botonMenu');
+  var menu = document.getElementById('menu');
+  if (botonMenu && menu) {
+    botonMenu.addEventListener('click', function(){
+      var abierto = menu.classList.toggle('abierto');
+      botonMenu.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    });
+  }
+})();
+</script>
+</body>
+</html>
